@@ -14,5 +14,5 @@ Bu depoda "Git ile Versiyon Kontrolü" kitabında ele alınan konuları da kapsa
 * [[Gün 7 - Commit Edilmiş Değişiklikleri Silmek|07. Gün: Commit Edilmiş Değişiklikleri Silmek]]
 * [[Gün 8 - Dal Oluşturmak|08. Gün: Dal Oluşturmak]]
 * [[Gün 9 - Değişiklikleri Birleştirme (Merge)|09. Gün: Değişiklikleri Birleştirme (Merge)]]
-* [[Gün 10 - Rebase|10. Gün|Rebase]]
+* [[Gün 10 - Rebase|10. Gün: Rebase]]
 * [[Gün 11 - Birlikte Çalışma (Collaboration)|11. Gün: Birlikte Çalışma (Collaboration)]]
